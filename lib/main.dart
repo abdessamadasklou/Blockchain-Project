@@ -17,6 +17,7 @@ class MyApp extends StatelessWidget {
         theme: ThemeData(
           brightness: Brightness.dark,
           primaryColor: Colors.cyan[400],
+          hintColor: Colors.deepOrange[200],
         ),
         home: HelloUI(),
       ),
