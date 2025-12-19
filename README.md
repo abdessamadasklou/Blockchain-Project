@@ -1,4 +1,4 @@
-# 🔗 HelloWorld Blockchain DApp
+# 🔗 Blockchain Projct
 
 <div align="center">
 
@@ -14,25 +14,6 @@
 [Features](#-features) • [Architecture](#-architecture) • [Getting Started](#-getting-started) • [Usage](#-usage) • [Testing](#-testing)
 
 </div>
-
----
-
-## 📋 Table of Contents
-
-- [Overview](#-overview)
-- [Features](#-features)
-- [Architecture](#-architecture)
-- [Tech Stack](#-tech-stack)
-- [Prerequisites](#-prerequisites)
-- [Installation](#-installation)
-- [Project Structure](#-project-structure)
-- [Smart Contract](#-smart-contract)
-- [Usage](#-usage)
-- [Testing](#-testing)
-- [Configuration](#-configuration)
-- [Troubleshooting](#-troubleshooting)
-- [Contributing](#-contributing)
-- [License](#-license)
 
 ---
 
